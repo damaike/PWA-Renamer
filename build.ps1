@@ -63,6 +63,7 @@ if (-not (Test-Path $appIcoPath)) {
 $outExe = Join-Path $root "PWA-Rename.exe"
 $manifest = Join-Path $root "app.manifest"
 $sources = @(
+    (Join-Path $root "src\AssemblyInfo.cs"),
     (Join-Path $root "src\Models.cs"),
     (Join-Path $root "src\ShellLinkHelper.cs"),
     (Join-Path $root "src\IconHelper.cs"),

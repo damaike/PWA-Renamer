@@ -2,6 +2,10 @@
 
 轻量、零第三方依赖的 Windows 小工具，用于统一列出 Microsoft Edge 与 Google Chrome 安装的所有 PWA 网页应用，并支持修改应用名称和图标。
 
+## 界面预览
+
+![PWA 管理器界面截图](docs/screenshot.png)
+
 ## 特性
 
 - **极简零依赖**：基于 Windows 内置 .NET Framework 4.x + WPF，无需安装额外运行库、Windows SDK 或第三方包，单文件可执行程序仅 ~144 KB。
@@ -16,7 +20,7 @@
 
 ## 使用与编译
 
-- **直接运行**：双击根目录下的 `PWA-Rename.exe`。
+- **直接运行**：前往 [Releases](https://github.com/damaike/PWA-Renamer/releases) 页面下载最新版本的 `PWA-Rename.exe`，双击运行即可。
 - **重新编译**（使用 Windows 自带 `csc.exe`，无需安装 Visual Studio 或 .NET SDK）：
   ```powershell
   powershell -ExecutionPolicy Bypass -File .\build.ps1
